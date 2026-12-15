@@ -1,26 +1,32 @@
-# Audrey Sénou
+![Audrey Sénou · Cloud et DevOps · Data · Full-Stack](./assets/profile-header.svg)
+
+## À propos
 
 Je travaille entre le cloud, la donnée et le développement web. En ce moment, j’approfondis l’automatisation des déploiements avec AWS, Ansible et Terraform.
 
-[LinkedIn](https://www.linkedin.com/in/k-audrey-senou-568b99221/) · Ouverte aux missions à distance (FR / EN)
+### Liens
 
-## Trois projets pour commencer
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-245984?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-audrey-senou-568b99221/) [![Dépôts GitHub](https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/skai-shiroe?tab=repositories) · Missions à distance (FR / EN)
 
-- [**Ansible : déployer la même architecture en local et sur AWS**](https://github.com/skai-shiroe/ansible-project)  
-  Deux inventaires pour tester la même installation, avec Laravel, Spring Boot, PostgreSQL et Redis.
-- [**AWS : suivre une donnée IoT de l’API au stockage**](https://github.com/skai-shiroe/devoir-final-aws)  
-  Un exercice avec Lambda, S3 et DynamoDB. Le dépôt montre l’architecture, le déploiement et les tests.
-- [**Portfolio : des démos qu’on peut essayer**](https://github.com/skai-shiroe/saudrey)  
-  Le code Next.js de mon portfolio, avec des scénarios Cloud et Data exécutés dans le navigateur sur des données fictives.
+## Stack technique
 
-## Outils
+**Cloud & DevOps**  
+![AWS](https://img.shields.io/badge/AWS-314A62?style=flat-square) ![Ansible](https://img.shields.io/badge/Ansible-314A62?style=flat-square&logo=ansible&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-314A62?style=flat-square&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-314A62?style=flat-square&logo=linux&logoColor=white)
 
-**Cloud** : AWS, Ansible, Terraform, Linux  
-**Data** : Python, SQL, PostgreSQL, Power BI  
-**Web et mobile** : Next.js, TypeScript, Supabase, Flutter
+**Data**  
+![Python](https://img.shields.io/badge/Python-35604D?style=flat-square&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-35604D?style=flat-square&logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-35604D?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-35604D?style=flat-square)
 
-## Activité GitHub
+**Web & Mobile**  
+![Next.js](https://img.shields.io/badge/Next.js-444B57?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-444B57?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-444B57?style=flat-square&logo=supabase&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-444B57?style=flat-square&logo=flutter&logoColor=white)
 
-![Dépôts publics, dépôts actifs et nombre de commits publics indexés par semaine sur les 28 jours affichés.](./assets/github-dashboard.svg)
+## Projets à découvrir
 
-[Voir l’historique des contributions](https://github.com/skai-shiroe#contribution-activity)
+- [**Architecture 3 tiers avec Ansible**](https://github.com/skai-shiroe/ansible-project) : deux inventaires pour tester le déploiement en local et sur AWS.
+- [**Pipeline IoT sur AWS**](https://github.com/skai-shiroe/devoir-final-aws) : de l’API au stockage, avec Lambda, S3 et DynamoDB.
+- [**Portfolio et démos interactives**](https://github.com/skai-shiroe/saudrey) : code Next.js et scénarios Cloud et Data sur des données fictives.
+
+## Stats GitHub
+
+![Activité GitHub sur 28 jours : dépôts publics, dépôts actifs et commits publics indexés par semaine.](./assets/github-dashboard.svg)
+
+[Voir mes contributions sur GitHub](https://github.com/skai-shiroe#contribution-activity)
