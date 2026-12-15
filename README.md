@@ -1,27 +1,26 @@
-# Audrey Sénou
+![Audrey Sénou · Cloud et DevOps · Data · Full-Stack](./assets/audrey-profile.svg)
 
-**Cloud & DevOps · Data · Full-Stack**
+<p align="center"><strong>J’automatise des déploiements, je transforme des données et je développe des applications web.</strong><br>
+<a href="https://www.linkedin.com/in/k-audrey-senou-568b99221/">LinkedIn</a> · <a href="https://github.com/skai-shiroe?tab=repositories">Mes dépôts</a></p>
 
-J’automatise des déploiements, je construis des pipelines de données et je développe des applications web. Dans mes projets, je documente l’architecture, les étapes de déploiement et les tests pour que quelqu’un d’autre puisse les reproduire.
+## Projets à explorer
 
-### Projets sélectionnés
+**01 · [Déployer une application 3 tiers avec Ansible](https://github.com/skai-shiroe/ansible-project)**  
+Un labo avec Laravel, Spring Boot, PostgreSQL et Redis. Le dépôt contient les inventaires pour tester le déploiement en local ou sur AWS EC2, ainsi qu’un guide d’installation.
 
-**01 / [Déploiement 3 tiers avec Ansible](https://github.com/skai-shiroe/ansible-project)**  
-Un laboratoire qui automatise le déploiement d’une application Laravel et d’un back-office Spring Boot, avec PostgreSQL et Redis. Le dépôt inclut des inventaires pour les essais en local et sur AWS EC2.
+**02 · [Traiter des données IoT sur AWS](https://github.com/skai-shiroe/devoir-final-aws)**  
+Un projet d’étude qui suit les données de l’API jusqu’au stockage : Lambda traite les événements, S3 conserve les données brutes et DynamoDB reçoit les agrégats. L’architecture et les tests sont documentés.
 
-**02 / [Pipeline de données IoT sur AWS](https://github.com/skai-shiroe/devoir-final-aws)**  
-Un projet d’étude qui ingère des données IoT via API Gateway et Lambda, stocke les données brutes dans S3 et enregistre les agrégats dans DynamoDB. L’infrastructure et les tests sont documentés.
+**03 · [Explorer mes démos Cloud et Data dans Next.js](https://github.com/skai-shiroe/saudrey)**  
+Le code source de mon portfolio et de ses démos interactives. Les scénarios utilisent des données fictives et s’exécutent dans le navigateur.
 
-**03 / [Portfolio et démonstrations techniques](https://github.com/skai-shiroe/saudrey)**  
-Un portfolio Next.js et TypeScript avec des démonstrations interactives. Les scénarios Data et Cloud tournent dans le navigateur sur des données fictives.
+## Mes outils
 
-### Outils
-
-- **Cloud & DevOps :** AWS, Ansible, Terraform
-- **Data :** Python, SQL, PostgreSQL, Power BI
-- **Full-Stack :** TypeScript, Next.js, APIs REST
+**Cloud & DevOps** · `AWS` `Ansible` `Terraform`  
+**Data** · `Python` `SQL` `PostgreSQL` `Power BI`  
+**Full-Stack** · `Next.js` `TypeScript` `APIs REST`
 
 ---
 
-**FR / EN** · Open to remote projects in cloud automation, data pipelines and web development.  
-[Me contacter sur LinkedIn](https://www.linkedin.com/in/k-audrey-senou-568b99221/)
+**Missions à distance · FR / EN**  
+Un déploiement à automatiser, un pipeline de données à construire ou une application web à développer ? [Parlons-en sur LinkedIn.](https://www.linkedin.com/in/k-audrey-senou-568b99221/)
