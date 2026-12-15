@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title desc">
+<title id="title">Audrey Sénou | Cloud, Data, Full-Stack</title><desc id="desc">Bannière bleu nuit et menthe avec un diagramme d’infrastructure à trois nœuds.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0B1427"/><stop offset="1" stop-color="#142B3F"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#294357" stroke-width="1"/></pattern>
+<clipPath id="round"><rect width="1000" height="290" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1000" height="290" fill="url(#bg)"/>
+<rect x="610" width="390" height="290" fill="url(#grid)"/>
+<path d="M610 24V266" stroke="#355166" stroke-dasharray="4 6"/>
+<path d="M793 83V140M793 140H698V202M793 140H894V202" stroke="#6FDBBC" stroke-width="2.5" fill="none"/>
+<circle cx="793" cy="140" r="5" fill="#70E1BF"/>
+<g fill="#132C3E" stroke="#60859A" stroke-width="2">
+<rect x="751" y="38" width="84" height="55" rx="10"/><rect x="656" y="183" width="84" height="55" rx="10"/><rect x="852" y="183" width="84" height="55" rx="10"/>
+</g>
+<g fill="none" stroke="#83E8C9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M776 72h29a6 6 0 000-12h-4a9 9 0 00-17-3 6 6 0 00-8 15z"/>
+<ellipse cx="698" cy="202" rx="11" ry="4"/><path d="M687 202v16c0 6 22 6 22 0v-16m-22 8c0 6 22 6 22 0"/>
+<path d="M886 204l-7 7 7 7m15-14 7 7-7 7m-4-16-6 18"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#C4DCE8" text-anchor="middle">
+<text x="793" y="119">INFRA</text><text x="698" y="262">DATA</text><text x="894" y="262">APPS</text>
+</g>
+<rect x="45" y="52" width="42" height="4" rx="2" fill="#83E8C9"/>
+<text x="45" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" letter-spacing="2" fill="#83E8C9">CLOUD &amp; DEVOPS</text>
+<text x="42" y="162" font-family="system-ui, Segoe UI, sans-serif" font-weight="750" font-size="72" fill="#F4F8FC">Audrey Sénou</text>
+<text x="46" y="212" font-family="system-ui, Segoe UI, sans-serif" font-size="27" fill="#D4E4EF">Infrastructure · Data · Full-Stack</text>
+</g></svg>
