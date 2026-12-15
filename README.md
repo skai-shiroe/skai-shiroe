@@ -1,30 +1,26 @@
-![Audrey Sénou · Cloud et DevOps · Data · Full-Stack](./assets/audrey-profile.svg)
+# Audrey Sénou
 
-<p align="center"><strong>J’automatise des déploiements, je transforme des données et je développe des applications web.</strong><br>
-<a href="https://www.linkedin.com/in/k-audrey-senou-568b99221/">LinkedIn</a> · <a href="https://github.com/skai-shiroe?tab=repositories">Mes dépôts</a></p>
+Je travaille entre le cloud, la donnée et le développement web. En ce moment, j’approfondis l’automatisation des déploiements avec AWS, Ansible et Terraform.
 
-## Projets à explorer
+[LinkedIn](https://www.linkedin.com/in/k-audrey-senou-568b99221/) · Ouverte aux missions à distance (FR / EN)
 
-**01 · [Déployer une application 3 tiers avec Ansible](https://github.com/skai-shiroe/ansible-project)**  
-Un labo avec Laravel, Spring Boot, PostgreSQL et Redis. Le dépôt contient les inventaires pour tester le déploiement en local ou sur AWS EC2, ainsi qu’un guide d’installation.
+## Trois projets pour commencer
 
-**02 · [Traiter des données IoT sur AWS](https://github.com/skai-shiroe/devoir-final-aws)**  
-Un projet d’étude qui suit les données de l’API jusqu’au stockage : Lambda traite les événements, S3 conserve les données brutes et DynamoDB reçoit les agrégats. L’architecture et les tests sont documentés.
+- [**Ansible : déployer la même architecture en local et sur AWS**](https://github.com/skai-shiroe/ansible-project)  
+  Deux inventaires pour tester la même installation, avec Laravel, Spring Boot, PostgreSQL et Redis.
+- [**AWS : suivre une donnée IoT de l’API au stockage**](https://github.com/skai-shiroe/devoir-final-aws)  
+  Un exercice avec Lambda, S3 et DynamoDB. Le dépôt montre l’architecture, le déploiement et les tests.
+- [**Portfolio : des démos qu’on peut essayer**](https://github.com/skai-shiroe/saudrey)  
+  Le code Next.js de mon portfolio, avec des scénarios Cloud et Data exécutés dans le navigateur sur des données fictives.
 
-**03 · [Explorer mes démos Cloud et Data dans Next.js](https://github.com/skai-shiroe/saudrey)**  
-Le code source de mon portfolio et de ses démos interactives. Les scénarios utilisent des données fictives et s’exécutent dans le navigateur.
+## Outils
 
-## Mes outils
+**Cloud** : AWS, Ansible, Terraform, Linux  
+**Data** : Python, SQL, PostgreSQL, Power BI  
+**Web et mobile** : Next.js, TypeScript, Supabase, Flutter
 
-![Cloud et DevOps : AWS, Ansible, Terraform, Linux. Data : Python, SQL, PostgreSQL, Power BI. Full-Stack : Next.js, TypeScript, Supabase, Flutter.](./assets/technology-stack.svg)
+## Activité GitHub
 
-## Mon activité GitHub
+![Dépôts publics, dépôts actifs et nombre de commits publics indexés par semaine sur les 28 jours affichés.](./assets/github-dashboard.svg)
 
-[![Tableau de bord sur 28 jours : dépôts publics, commits publics indexés, dépôts actifs et activité par semaine.](./assets/github-dashboard.svg)](https://github.com/skai-shiroe#contribution-activity)
-
-[Voir l’historique sur GitHub ↗](https://github.com/skai-shiroe#contribution-activity)
-
----
-
-**Missions à distance · FR / EN**  
-Un déploiement à automatiser, un pipeline de données à construire ou une application web à développer ? [Parlons-en sur LinkedIn.](https://www.linkedin.com/in/k-audrey-senou-568b99221/)
+[Voir l’historique des contributions](https://github.com/skai-shiroe#contribution-activity)
