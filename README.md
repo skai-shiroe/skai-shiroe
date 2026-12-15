@@ -16,9 +16,13 @@ Le code source de mon portfolio et de ses démos interactives. Les scénarios ut
 
 ## Mes outils
 
-**Cloud & DevOps** · `AWS` `Ansible` `Terraform`  
-**Data** · `Python` `SQL` `PostgreSQL` `Power BI`  
-**Full-Stack** · `Next.js` `TypeScript` `APIs REST`
+![Cloud et DevOps : AWS, Ansible, Terraform, Linux. Data : Python, SQL, PostgreSQL, Power BI. Full-Stack : Next.js, TypeScript, Supabase, Flutter.](./assets/technology-stack.svg)
+
+## Mon activité GitHub
+
+[![Tableau de bord sur 28 jours : dépôts publics, commits publics indexés, dépôts actifs et activité par semaine.](./assets/github-dashboard.svg)](https://github.com/skai-shiroe#contribution-activity)
+
+[Voir l’historique sur GitHub ↗](https://github.com/skai-shiroe#contribution-activity)
 
 ---
 
